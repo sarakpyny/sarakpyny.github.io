@@ -10,22 +10,23 @@ import BaseLayout from "../layouts/BaseLayout.astro";
   <section class="page">
     <h1>Projects</h1>
     <p class="intro">
-      Selected work in machine learning, statistics, data analysis, and
-      research-oriented modeling.
+      Selected projects in machine learning and statistics, fairness,
+      probability, and recommendation systems.
     </p>
 
     <div class="project-list">
       <article class="project-card">
-        <p class="project-tag">MLOps · Deployment · 2026</p>
-        <h2>ML System Deployment</h2>
+        <p class="project-tag">NLP · MLOps · 2026</p>
+        <h2>Deploying Topic Models for French Electoral Manifestos</h2>
         <p>
-          Built and deployed a reproducible machine learning system with modular
-          training pipelines, experiment tracking, API serving, containerized
-          deployment, and CI/CD workflows.
+          Turned a research workflow for analyzing French electoral manifestos
+          into a reproducible topic modeling system. This project focuses on
+          training pipelines, MLflow experiment tracking, a FastAPI service, and
+          automated deployment to Kubernetes.
         </p>
         <p class="tools">
-          <strong>Tools:</strong> Python, FastAPI, MLflow, Docker, GitHub Actions,
-          Kubernetes, ArgoCD
+          <strong>Methods &amp; tools:</strong> Python, FastAPI, MLflow, Docker, GitHub
+          Actions, Kubernetes, ArgoCD
         </p>
         <p class="project-link">
           <a
@@ -33,7 +34,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
             target="_blank"
             rel="noopener noreferrer"
           >
-            View project
+            Code
           </a>
         </p>
       </article>
@@ -42,12 +43,14 @@ import BaseLayout from "../layouts/BaseLayout.astro";
         <p class="project-tag">NLP · Topic Modeling · Regression · 2026</p>
         <h2>Party Influence in French Electoral Manifestos</h2>
         <p>
-          Analyzed French electoral manifestos to examine whether political
-          discourse is more strongly associated with party ideology or with
-          candidates’ socio-professional characteristics.
+          Used topic modeling and regression to investigate whether political
+          discourse in French electoral manifestos is more strongly associated
+          with party ideology or candidates’ socio-professional characteristics.
+          The focus here is the research question and statistical analysis,
+          complementing the deployment work above.
         </p>
         <p class="tools">
-          <strong>Tools:</strong> Python, NLP, topic modeling, regression
+          <strong>Methods &amp; tools:</strong> Python, NLP, topic modeling, regression
         </p>
         <p class="project-link">
           <a
@@ -55,7 +58,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
             target="_blank"
             rel="noopener noreferrer"
           >
-            View project
+            Code
           </a>
         </p>
       </article>
@@ -71,7 +74,8 @@ import BaseLayout from "../layouts/BaseLayout.astro";
           between predictive performance and fairness metrics.
         </p>
         <p class="tools">
-          <strong>Tools:</strong> Python, fairness metrics, representation learning
+          <strong>Methods &amp; tools:</strong> Python, fairness metrics, representation
+          learning
         </p>
         <p class="project-link">
           <a
@@ -79,7 +83,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
             target="_blank"
             rel="noopener noreferrer"
           >
-            View project
+            Code
           </a>
         </p>
       </article>
@@ -88,12 +92,12 @@ import BaseLayout from "../layouts/BaseLayout.astro";
         <p class="project-tag">Machine Learning · Regression · 2025</p>
         <h2>IP Paris Hackathon 6</h2>
         <p>
-          Developed a regression pipeline to predict students' MathScore using
-          preprocessing, feature engineering, and model comparison on structured
-          training data.
+          Developed a regression pipeline to predict students’ mathematics
+          scores, combining data preprocessing, feature engineering, and model
+          comparison with XGBoost.
         </p>
         <p class="tools">
-          <strong>Tools:</strong> Python, machine learning, XGBoost
+          <strong>Methods &amp; tools:</strong> Python, machine learning, XGBoost
         </p>
         <p class="project-link">
           <a
@@ -101,21 +105,21 @@ import BaseLayout from "../layouts/BaseLayout.astro";
             target="_blank"
             rel="noopener noreferrer"
           >
-            View project
+            Code
           </a>
         </p>
       </article>
 
       <article class="project-card">
         <p class="project-tag">Probability · Monte Carlo · 2025</p>
-        <h2>Probabilistic Couplings</h2>
+        <h2>Coupling Probability Distributions</h2>
         <p>
-          Investigated couplings of probability distributions with high
-          probability of equality, combining probabilistic reasoning with Monte
-          Carlo methods in a research-oriented setting.
+          Studied how to construct jointly distributed random variables with
+          specified marginal distributions and a high probability of being
+          equal, combining probabilistic reasoning with Monte Carlo methods.
         </p>
         <p class="tools">
-          <strong>Tools:</strong> Probability, Monte Carlo methods
+          <strong>Methods &amp; tools:</strong> Probability, Monte Carlo methods
         </p>
         <p class="project-link">
           <a
@@ -123,21 +127,21 @@ import BaseLayout from "../layouts/BaseLayout.astro";
             target="_blank"
             rel="noopener noreferrer"
           >
-            View project
+            Code
           </a>
         </p>
       </article>
 
       <article class="project-card">
         <p class="project-tag">Data Analysis · Recommendation · 2024</p>
-        <h2>IMDb Data Analysis and Movie Recommendation System</h2>
+        <h2>Movie Recommendation &amp; IMDb Analysis</h2>
         <p>
-          Developed a movie recommendation system and carried out exploratory
-          analysis on IMDb data to study movie characteristics, user
-          preferences, and recommendation patterns.
+          Built a movie recommendation system and explored IMDb data to study
+          movie characteristics and support personalized recommendations.
         </p>
         <p class="tools">
-          <strong>Tools:</strong> Python, data analysis, recommendation systems, visualization
+          <strong>Methods &amp; tools:</strong> Python, data analysis, recommendation
+          systems, visualization
         </p>
         <p class="project-link">
           <a
@@ -145,7 +149,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
             target="_blank"
             rel="noopener noreferrer"
           >
-            View project
+            Code
           </a>
         </p>
       </article>
@@ -184,7 +188,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
     border-bottom: 1px solid var(--line);
   }
 
-  .project-tag {
+  .project-card .project-tag {
     margin: 0 0 0.3rem;
     font-size: 0.8rem;
     letter-spacing: 0.04em;
@@ -206,11 +210,11 @@ import BaseLayout from "../layouts/BaseLayout.astro";
     font-size: 0.98rem;
   }
 
-  .tools {
+  .project-card .tools {
     margin-top: 0.55rem;
   }
 
-  .project-link {
+  .project-card .project-link {
     margin-top: 0.55rem;
   }
 
@@ -222,5 +226,10 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
   .project-link a:hover {
     text-decoration: underline;
+  }
+  .project-link a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+    border-radius: 2px;
   }
 </style>

@@ -4,7 +4,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
 <BaseLayout
   title="About | Sarakpy Ny"
-  description="About Sarakpy Ny, MSc student in Data Science, Statistics, and Machine Learning at ENSAE Paris, Institut Polytechnique de Paris. Background, interests, and experience."
+  description="About Sarakpy Ny, doctoral researcher at IMT Atlantique and Inria, Odyssey team. Research in scientific machine learning, active learning, and dynamical systems."
   canonical="https://sarakpyny.github.io/about/"
 >
   <section class="page">
@@ -12,59 +12,85 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
     <div class="content">
       <p>
-        I am Sarakpy Ny, a Master's student in Data Science, Statistics, and
-        Machine Learning at
-        <a
-          href="https://www.ensae.fr/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          ENSAE Paris,
-        </a>
-        <a
-          href="https://www.ip-paris.fr/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Institut Polytechnique de Paris
-        </a>. Before that, I studied applied mathematics and statistics at the
-        <a href="https://itc.edu.kh/" target="_blank" rel="noopener noreferrer">
-          Institute of Technology of Cambodia.
-        </a>
-      </p>
-
-      <p>
-        My work has combined applied data science and research-oriented machine
-        learning. Through internships and academic projects, I have worked on
-        recommendation systems, energy performance prediction, financial data
-        analysis, sequence models, fairness in machine learning, natural
-        language processing, and scientific machine learning.
-      </p>
-
-      <p>
-        I am currently doing an internship at
+        I am Sarakpy Ny, a doctoral researcher at
         <a
           href="https://www.imt-atlantique.fr/"
           target="_blank"
-          rel="noopener noreferrer"
+          rel="noopener noreferrer">IMT Atlantique</a
         >
-          IMT Atlantique
-        </a>
-        in collaboration with
-        <a
+        and <a
           href="https://www.inria.fr/en/odyssey"
           target="_blank"
-          rel="noopener noreferrer"
-        >
-          INRIA Odyssey,
-        </a> where I work on active learning methods for the correction of numerical
-        models.
+          rel="noopener noreferrer">Inria, Odyssey team</a
+        >.
       </p>
-
       <p>
-        More broadly, I am interested in machine learning, statistical learning,
-        and scientific modeling, especially in settings where theory,
-        computation, and real-world applications meet.
+        My research explores how machine learning can improve numerical models
+        of dynamical systems while making efficient use of training data. I
+        focus on active learning and neural closure modeling: choosing
+        informative training examples and learning to represent processes that
+        numerical models do not explicitly resolve.
+      </p>
+      <p>
+        My PhD supervisors are
+        <a
+          href="https://laurentdebreu.github.io/"
+          target="_blank"
+          rel="noopener noreferrer">Laurent Debreu</a
+        >
+        (Inria),
+        <a
+          href="https://www.imt-atlantique.fr/fr/personne/thierry-chonavel"
+          target="_blank"
+          rel="noopener noreferrer">Thierry Chonavel</a
+        >
+        and <a
+          href="https://saidouala.github.io/"
+          target="_blank"
+          rel="noopener noreferrer">Said Ouala</a
+        >
+        (IMT Atlantique), and
+        <a
+          href="https://www.shom.fr/fr/liste-actualites/decouvrez-wenswot"
+          target="_blank"
+          rel="noopener noreferrer">Franck Dumas</a
+        >
+        (SHOM).
+      </p>
+      <p>
+        I completed my master's degree at
+        <a
+          href="https://www.ensae.fr/"
+          target="_blank"
+          rel="noopener noreferrer">ENSAE Paris</a
+        >,
+        <a
+          href="https://www.ip-paris.fr/"
+          target="_blank"
+          rel="noopener noreferrer">Institut Polytechnique de Paris</a
+        >, specializing in Data Science, Statistics, and Machine Learning.
+        Before that, I completed three years of the five-year engineering
+        program in Applied Mathematics and Statistics at the
+        <a href="https://itc.edu.kh/" target="_blank" rel="noopener noreferrer"
+          >Institute of Technology of Cambodia</a
+        >.
+      </p>
+      <p>
+        Before starting my PhD, I explored these research questions during an
+        internship at IMT Atlantique and Inria, Odyssey team, working on active
+        learning for neural subgrid-scale parameterization. Earlier, at
+        <a
+          href="https://crest.science/"
+          target="_blank"
+          rel="noopener noreferrer">CREST</a
+        >, I studied memory compression in LSTMs through information-theoretic
+        projection and analyzed sequence models for time series.
+      </p>
+      <p>
+        Alongside my research experience, I have worked on applied data science
+        problems: recommendation systems at Carrefour, housing energy
+        performance prediction at the Ministry of Ecology and Territories, and
+        financial data analysis at Paris Partners Softwares.
       </p>
     </div>
   </section>
@@ -98,5 +124,11 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
   .content a:hover {
     text-decoration: underline;
+  }
+
+  .content a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+    border-radius: 2px;
   }
 </style>

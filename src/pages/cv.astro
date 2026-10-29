@@ -4,112 +4,251 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
 <BaseLayout
   title="CV | Sarakpy Ny"
-  description="CV of Sarakpy Ny, MSc student in Data Science, Statistics, and Machine Learning. Education, experience, skills, and downloadable resume."
+  description="CV of Sarakpy Ny, doctoral researcher at IMT Atlantique and Inria, Odyssey team. Education, research, applied data science, skills, and downloadable resume."
   canonical="https://sarakpyny.github.io/cv/"
 >
   <section class="page">
     <h1>CV</h1>
-
+    <div class="cv-actions">
+      <a class="cv-link" href="/files/cv.pdf" download="Sarakpy-Ny-CV.pdf"
+        >Download CV (PDF)</a
+      >
+    </div>
     <div class="cv-section">
       <h2>Education</h2>
-
+      <div class="entry">
+        <div class="entry-head">
+          <h3>IMT Atlantique</h3>
+          <p class="date">2026–present</p>
+        </div>
+        <p>PhD in Signal, Image, Vision — in progress.</p>
+      </div>
       <div class="entry">
         <div class="entry-head">
           <h3>ENSAE Paris, Institut Polytechnique de Paris</h3>
           <p class="date">2022–2026</p>
         </div>
         <p>
-          Master's of Science (MSc), specializing in Data Science, Statistics,
-          and Machine Learning.
+          Engineering degree and Master of Science (MSc), specializing in Data
+          Science, Statistics, and Machine Learning.
         </p>
       </div>
-
       <div class="entry">
         <div class="entry-head">
           <h3>Institute of Technology of Cambodia</h3>
           <p class="date">2019–2022</p>
         </div>
         <p>
-          Engineering program, specializing in Applied Mathematics and
-          Statistics.
+          Engineering program (3 of 5 years completed), specializing in Applied
+          Mathematics and Statistics.
         </p>
       </div>
     </div>
-
     <div class="cv-section">
-      <h2>Selected Experience</h2>
-
+      <h2>Research Experience</h2>
       <div class="entry">
         <div class="entry-head">
-          <h3>IMT Atlantique &amp; INRIA Odyssey</h3>
-          <p class="date">2026</p>
+          <h3>Doctoral Researcher</h3>
+          <p class="date">Dec 2026–present</p>
         </div>
+        <p class="institution">IMT Atlantique &amp; Inria, Odyssey team</p>
         <p>
-          Scientific Machine Learning internship on active learning methods for
-          the correction of numerical models, with a focus on neural
-          subgrid-scale parameterization.
+          Research on scientific machine learning, active learning,
+          data-efficient learning, and neural closure modeling for dynamical
+          systems.
+        </p>
+        <p class="supervisors">
+          Supervisors:
+          <a
+            href="https://www.imt-atlantique.fr/fr/personne/thierry-chonavel"
+            target="_blank"
+            rel="noopener noreferrer">Thierry Chonavel</a
+          >
+          and <a
+            href="https://saidouala.github.io/"
+            target="_blank"
+            rel="noopener noreferrer">Said Ouala</a
+          >
+          (IMT Atlantique),
+          <a
+            href="https://laurentdebreu.github.io/"
+            target="_blank"
+            rel="noopener noreferrer">Laurent Debreu</a
+          >
+          (Inria), and
+          <a
+            href="https://www.shom.fr/fr/liste-actualites/decouvrez-wenswot"
+            target="_blank"
+            rel="noopener noreferrer">Franck Dumas</a
+          >
+          (SHOM).
         </p>
       </div>
-
       <div class="entry">
         <div class="entry-head">
-          <h3>CREST – IP Paris</h3>
-          <p class="date">2025</p>
+          <h3>Research Intern in Scientific Machine Learning</h3>
+          <p class="date">Apr–Oct 2026</p>
         </div>
+        <p class="institution">IMT Atlantique &amp; Inria, Odyssey team</p>
         <p>
-          Research internship on memory compression in LSTMs via
-          information-theoretic projection, in connection with sequence models
-          and representation efficiency.
+          Investigated active learning methods for neural subgrid-scale
+          parameterization to correct numerical models.
+        </p>
+        <p class="supervisors">
+          Supervisors: <a
+            href="https://laurentdebreu.github.io/"
+            target="_blank"
+            rel="noopener noreferrer">Laurent Debreu</a
+          >
+          and <a
+            href="https://saidouala.github.io/"
+            target="_blank"
+            rel="noopener noreferrer">Said Ouala</a
+          >.
         </p>
       </div>
-
       <div class="entry">
         <div class="entry-head">
-          <h3>Carrefour</h3>
-          <p class="date">2025</p>
+          <h3>Research Intern in Machine Learning</h3>
+          <p class="date">Jun–Sep 2025</p>
         </div>
+        <p class="institution">CREST, Institut Polytechnique de Paris</p>
         <p>
-          Worked on prediction of product repurchase using customers’ purchase
-          history in a recommendation setting.
+          Studied memory compression in LSTMs through information-theoretic
+          projection and analyzed LSTMs and Transformers in time-series
+          modeling.
+        </p>
+        <p class="supervisors">
+          Supervisor: <a
+            href="https://azalk.github.io/"
+            target="_blank"
+            rel="noopener noreferrer">Azadeh Khaleghi</a
+          >.
         </p>
       </div>
-
+    </div>
+    <div class="cv-section">
+      <h2>Applied Data Science Experience</h2>
       <div class="entry">
         <div class="entry-head">
-          <h3>Ministry of Ecology and Territories</h3>
-          <p class="date">2024</p>
+          <h3>Data Scientist</h3>
+          <p class="date">Nov 2024–May 2025</p>
         </div>
+        <p class="institution">Carrefour (contract)</p>
         <p>
-          Contributed to the estimation of housing energy performance by
-          improving prediction methodology with machine learning and confidence
+          Developed a recommendation model using customer purchase histories to
+          predict product repurchases.
+        </p>
+      </div>
+      <div class="entry">
+        <div class="entry-head">
+          <h3>Data Science Intern</h3>
+          <p class="date">Apr–Sep 2024</p>
+        </div>
+        <p class="institution">Ministry of Ecology and Territories</p>
+        <p>
+          Improved machine learning methods for estimating the energy
+          performance of the housing stock (DPE) and provided confidence
           indicators.
         </p>
       </div>
+      <div class="entry">
+        <div class="entry-head">
+          <h3>Data Science Intern</h3>
+          <p class="date">Jun–Aug 2023</p>
+        </div>
+        <p class="institution">Paris Partners Softwares</p>
+        <p>
+          Visualized financial data and applied machine learning methods to
+          limit-order-book forecasting.
+        </p>
+      </div>
     </div>
-
     <div class="cv-section">
-      <h2>Skills</h2>
+      <h2>Scholarships &amp; Academic Distinctions</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <h3>Eiffel Excellence Scholarship</h3>
+          <p class="date">Apr 2022</p>
+        </div>
+        <p>Three-year excellence scholarship to study in France.</p>
+      </div>
+      <div class="entry">
+        <div class="entry-head">
+          <h3>IP Paris entrance examination</h3>
+          <p class="date">Nov 2021</p>
+        </div>
+        <p>Admitted to ENSAE Paris.</p>
+      </div>
+    </div>
+    <div class="cv-section">
+      <h2>Teaching, Leadership &amp; Service</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <h3>Project Coordinator</h3>
+          <p class="date">Feb 2024–Mar 2025</p>
+        </div>
+        <p class="institution">Association des Polytechniciens Khmers (AXK)</p>
+        <p>
+          Supported project managers with project-related administrative tasks.
+        </p>
+      </div>
+      <div class="entry">
+        <div class="entry-head">
+          <h3>Volunteer Mathematics Tutor</h3>
+          <p class="date">2023–2025</p>
+        </div>
+        <p>
+          Provided remote mathematics courses for ITC students preparing for the
+          IP Paris entrance examination.
+        </p>
+      </div>
+      <div class="entry">
+        <div class="entry-head">
+          <h3>Mathematics Tutor</h3>
+          <p class="date">Jan–Jun 2022</p>
+        </div>
+        <p class="institution">Institute of Technology of Cambodia</p>
+        <p>Taught mathematics to first- and second-year students.</p>
+      </div>
+      <div class="entry">
+        <div class="entry-head">
+          <h3>Community Outreach Volunteer</h3>
+          <p class="date">2019</p>
+        </div>
+        <p class="institution">Kandal, Cambodia</p>
+        <p>Shared COVID-19 prevention information with local communities.</p>
+      </div>
+    </div>
+    <div class="cv-section">
+      <h2>Selected Projects</h2>
       <p>
-        <strong>Programming:</strong> Python, R, SAS, Stata
+        Work in NLP, MLOps, fairness, probability, regression, and
+        recommendation systems.
+      </p>
+      <p><a class="cv-link" href="/projects">View projects and code</a></p>
+    </div>
+    <div class="cv-section">
+      <h2>Technical Skills</h2>
+      <p><strong>Programming:</strong> Python, R, SAS, Stata</p>
+      <p><strong>Databases:</strong> PostgreSQL</p>
+      <p>
+        <strong>ML engineering:</strong> FastAPI, MLflow, Docker, Kubernetes, GitHub
+        Actions, ArgoCD
       </p>
       <p>
-        <strong>Databases:</strong> SQL, PostgreSQL
-      </p>
-      <p>
-        <strong>Tools:</strong> Git, MLflow, Docker, Kubernetes, FastAPI, Streamlit,
-        LaTeX
+        <strong>Tools:</strong> Git, VS Code, Jira, Streamlit, LaTeX, Microsoft Office
       </p>
     </div>
-
-    <div class="cv-actions">
-      <a
-        class="cv-link"
-        href="/files/cv.pdf"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Download CV (PDF)
-      </a>
+    <div class="cv-section">
+      <h2>Languages &amp; Interests</h2>
+      <p>
+        <strong>Languages:</strong> Khmer (native), English (C1), French (B2)
+      </p>
+      <p>
+        <strong>Interests:</strong> Football, tennis (beginner), history books, and
+        classical guitar
+      </p>
     </div>
   </section>
 </BaseLayout>
@@ -125,13 +264,6 @@ import BaseLayout from "../layouts/BaseLayout.astro";
     letter-spacing: -0.02em;
     margin: 0 0 0.8rem;
     font-weight: 600;
-  }
-
-  .intro {
-    margin: 0 0 1.8rem;
-    color: var(--text);
-    font-size: 1rem;
-    line-height: 1.8;
   }
 
   .cv-section {
@@ -169,11 +301,12 @@ import BaseLayout from "../layouts/BaseLayout.astro";
     font-weight: 600;
   }
 
-  .date {
+  .entry-head .date {
     margin: 0;
     font-size: 0.92rem;
-    color: var(--text);
+    color: var(--muted);
     white-space: nowrap;
+    flex-shrink: 0;
   }
 
   .entry p,
@@ -189,7 +322,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
   }
 
   .cv-actions {
-    margin-top: 1.5rem;
+    margin-top: 0.5rem;
   }
 
   .cv-link {
@@ -203,53 +336,29 @@ import BaseLayout from "../layouts/BaseLayout.astro";
     text-decoration: underline;
   }
 
-  .cv-download {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 0.78rem 1.1rem;
-    border: 1px solid var(--line-strong);
-    border-radius: 10px;
-    background: var(--card);
-    color: var(--text);
-    text-decoration: none;
+  .entry .institution {
+    margin-bottom: 0.4rem;
     font-weight: 500;
-    font-size: 0.95rem;
-    transition:
-      background-color 0.15s ease,
-      border-color 0.15s ease,
-      color 0.15s ease,
-      transform 0.15s ease,
-      box-shadow 0.15s ease;
   }
 
-  .cv-download:hover {
-    color: var(--text);
-    background: var(--card);
-    border-color: var(--accent);
-    transform: translateY(-1px);
-    box-shadow: var(--shadow-soft);
+  .entry .supervisors {
+    margin-top: 0.45rem;
+    font-size: 0.92rem;
   }
 
-  .button {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 0.68rem 0.95rem;
-    border: 1px solid var(--text);
-    border-radius: 8px;
+  .supervisors a {
+    color: var(--accent);
     text-decoration: none;
-    font-weight: 500;
-    font-size: 0.95rem;
   }
 
-  .button.primary {
-    background: var(--text);
-    color: #ffffff;
+  .supervisors a:hover {
+    text-decoration: underline;
   }
 
-  .button.primary:hover {
-    opacity: 0.95;
+  a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+    border-radius: 2px;
   }
 
   @media (max-width: 640px) {
@@ -259,7 +368,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
       gap: 0.15rem;
     }
 
-    .date {
+    .entry-head .date {
       white-space: normal;
     }
   }
