@@ -26,7 +26,7 @@ npm run preview
 
 Local edits and preview commands do not publish the website. The GitHub Actions
 workflow deploys the site when changes are pushed to `main`, or when the workflow
-is manually triggered. Keep these December updates local until ready to publish.
+is manually triggered.
 
 ## Chatbot
 
@@ -38,3 +38,24 @@ will reflect the deployed backend until that project is separately updated.
 For local preview of the updated chatbot backend, optional logging configuration,
 and automated tests, see [the chatbot backend guide](chatbot-backend/README.md).
 Set `PUBLIC_CHAT_API_URL` when starting Astro to point it at the local backend.
+
+
+## Merge and publish the December update
+
+Commit any pending changes on each update branch first, then run:
+
+```sh
+cd ~/sarakpyny.github.io/chatbot-backend
+git fetch origin
+git switch main
+git pull --ff-only origin main
+git merge december-2026-update
+git push origin main
+
+cd ~/sarakpyny.github.io
+git fetch origin
+git switch main
+git pull --ff-only origin main
+git merge december-2026-update
+git push origin main
+```
